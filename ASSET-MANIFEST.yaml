@@ -23,8 +23,8 @@ character_scope:
   official: false
   commercial_use: prohibited (character assets)
 rights_holders:
-  character_ip: Disney / Marvel and their respective rights holders
-  affiliation: none (not affiliated with, authorized, sponsored or endorsed by Disney, Marvel, Sony, or OpenAI)
+  character_ip: Disney, Sony / Marvel and their respective rights holders
+  affiliation: none (not affiliated with, authorized, sponsored or endorsed by Disney, Sony, Marvel, or OpenAI)
   take_down: remove assets promptly upon rights-holder request
 summary: >-
   基于 Iris-change/spider-codex (MIT) 二次修改的 Windows 开屏启动器，仅保留红衣蜘蛛侠一位角色的 360 帧动画：
@@ -78,4 +78,5 @@ notes: 与当前装机目录同源；上游第三方原件仍在公共库 repos/
 
 
 repo_scope_note: 本 GitHub 仓库只包含代码、构建脚本与文档；scarlet-transparent-frames/、Spider-Codex.ico、assets/splash-bg.jpg 不随仓库分发，请按 README 从上游自行获取或自备。
+
 
