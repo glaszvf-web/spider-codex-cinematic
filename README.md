@@ -10,11 +10,18 @@
 
 > 如果它让你打开 ChatGPT 时多了半秒钟的好心情，顺手点一颗星吧，这对我真的很重要。
 
-## 先看演示（长什么样）
+## 动画演示
 
-仓库只放代码，所以这里不贴角色截图和图包；想先感受一下节奏，可以看上游客流里的红衣蜘蛛侠演示短片：[scarlet-launch.mp4](https://github.com/Iris-change/spider-codex/blob/main/docs/scarlet-launch.mp4) · [scarlet-launch.gif](https://github.com/Iris-change/spider-codex/blob/main/docs/scarlet-launch.gif)（上游原版是双角色，短片里的红衣蜘蛛侠部分就是这套动画的底子，本仓库的版本在此基础上重做了窗口、调色、HUD 与退场）。
+原项目 [Iris-change/spider-codex](https://github.com/Iris-change/spider-codex) 把演示动图放在仓库 `docs/` 里，README 用「GIF 预览 + 点开看 MP4」的表格展示。本仓库只开源代码、不搬运角色素材，所以这里直接引用上游仓库托管的红衣蜘蛛侠演示动图与短片（未复制进本仓库）：
 
-按时间顺序，打开后会依次看到这些：
+| 红衣蜘蛛侠开屏 | 手腕蛛丝开场 |
+| :---: | :---: |
+| [![红衣蜘蛛侠开屏演示（上游托管）](https://raw.githubusercontent.com/Iris-change/spider-codex/main/docs/scarlet-launch.gif)](https://github.com/Iris-change/spider-codex/blob/main/docs/scarlet-launch.mp4) | [![手腕蛛丝演示（上游托管）](https://raw.githubusercontent.com/Iris-change/spider-codex/main/docs/wrist-demo.gif)](https://github.com/Iris-change/spider-codex/blob/main/docs/wrist-demo.mp4) |
+| [观看红衣蜘蛛侠短片](https://github.com/Iris-change/spider-codex/blob/main/docs/scarlet-launch.mp4) | [观看腕部蛛丝短片](https://github.com/Iris-change/spider-codex/blob/main/docs/wrist-demo.mp4) |
+
+> 说明：动图展示的是上游原版（透明窗、迈尔斯 + 红衣蜘蛛侠双角色）里的红衣蜘蛛侠部分；本仓库的版本在它的 360 帧动画基础上，把窗口做成了全屏电影调色版，重做了 HUD、字标缓入、退场与防闪交接。本仓库本身不存放这些动图或任何角色截图。
+
+按时间顺序，打开本仓库版本后会依次看到：
 
 1. **黑场淡入** —— 全屏铺满，不留桌面边框；暗调夜景城市在后面缓缓推近。
 2. **手腕蛛丝** —— 从屏幕边缘射出一道细蛛丝，白网在夜景上迅速铺开。
