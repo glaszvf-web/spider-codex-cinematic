@@ -1,5 +1,6 @@
-id: asset_pack_spider_codex_cinematic_20261222
-title: 蜘蛛侠 · 猩红协议 · 电影感开屏启动器（spider-codex-cinematic）
+# DOUBAO-ORIGIN · ASSET-MANIFEST · Maintainer (DOUBAO-ORIGIN) 2026-12-22 / 更新 2026-12-25
+id: spider-codex-cinematic
+title: 蛛丝开场 · 红衣蜘蛛侠版 ChatGPT 电影感开屏（spider-codex-cinematic）
 theme: splash-launcher / spider-codex-cinematic
 author: Maintainer (DOUBAO-ORIGIN) — 二次修改；上游原作者 Iris-change
 upstream:
@@ -10,73 +11,44 @@ upstream:
   license_file: LICENSE
   author: Iris-change
 created: 2026-12-22
-publication_status: published on GitHub (code + docs only; character assets not redistributed in repo)
+publication_status: published on GitHub — CODE + DOCS ONLY
+open_source_scope: >-
+  This repository only open-sources the launcher code, build script, configuration example and
+  documentation. Animation frames, character likeness, icons, background images, screenshots and GIFs
+  are NOT included in this repository and are NOT licensed under MIT.
 license: >-
-  MIT for original launcher code, build script and documentation (upstream Copyright (c) 2026 Iris-change);
-  animation frames, character likeness and icon are NOT MIT-licensed and are included only as non-commercial fan-tribute display assets.
+  MIT for original launcher code, build script and documentation (upstream Copyright (c) 2026 Iris-change).
+  Character assets are not distributed here and are not covered by MIT.
 character_scope:
   included:
-    - Spider-Man / Scarlet Spider suit (Peter Parker) — 360-frame scarlet-transparent-frames set only
+    - Spider-Man / Scarlet Spider suit (Peter Parker) — in the launcher's intended usage only; frames are NOT hosted in this repo
   explicitly_excluded:
     - Miles Morales (no frames, no icons, no role-switch entries)
   fan_tribute: true
   official: false
-  commercial_use: prohibited (character assets)
+  commercial_use: prohibited
 rights_holders:
   character_ip: Disney, Sony / Marvel and their respective rights holders
   affiliation: none (not affiliated with, authorized, sponsored or endorsed by Disney, Sony, Marvel, or OpenAI)
-  take_down: remove assets promptly upon rights-holder request
+  take_down: remove related materials promptly upon rights-holder request
 summary: >-
-  基于 Iris-change/spider-codex (MIT) 二次修改的 Windows 开屏启动器，仅保留红衣蜘蛛侠一位角色的 360 帧动画：
-  全屏电影调色背景 + 原创 WPF 矢量 HUD + 宿主预热链接入 + 双窗口防闪 + 黑场渐隐平滑交接 + 柔和淡入字标。
+  给 Windows 版 ChatGPT / Codex 桌面端做的红衣蜘蛛侠电影感开屏启动器（仅开源代码）：
+  全屏电影调色背景 + 合成线程 HUD + 可选宿主预热链 + 双窗口防闪 + 黑场渐隐平滑交接。
 entry: README.md
-readme: README.md
-disclaimer: DISCLAIMER.md
-third_party_notices: THIRD-PARTY-NOTICES.md
-release_checklist: PUBLIC-RELEASE-CHECKLIST.md
-tags: [splash, launcher, codex, chatgpt, wpf, hud, cinematic, spider-man, fan-tribute, derivative-work, mit]
-source_files:
-  - src/ShortcutLauncher.cs
-  - src/build.ps1
-  - Spider-Codex.ico
-  - assets/splash-bg.jpg
-  - scarlet-transparent-frames/manifest.json
-  - scarlet-transparent-frames/000.png ... 359.png
-changes_vs_upstream:
-  - 固定只播红衣蜘蛛侠，移除迈尔斯素材引用、NEXT 角色切换与 next-role.txt 写入（本包只有一位角色）
-  - 播片同时后台调用宿主 codex-boot.ps1 -NoBoot 预热（9341 端口 + 皮肤/回复卡片注入），路径可由 config.json 配置，未配置则纯播动画
-  - AllowsTransparency 透明分层窗改为不透明硬件加速全屏窗（含任务栏），蜘蛛侠夜景壁纸压暗调色背景 + 缓慢推近
-  - 新增整套 WPF 矢量 HUD：发丝环、四段猩红短弧、72 细刻度、渐隐拖尾弧、取景角弧、双环绕光点（已移除覆盖头像的环绕光点线）、蜘蛛感应涟漪、下弧频谱条、揭示冲击波/水平横芒/半调点环/微字标、胶片颗粒、进度线、四角角标、SPIDER-MAN / SCARLET PROTOCOL 字标
-  - 质感层：assets/splash-bg.jpg 电影调色背景（冷暗部+暖红高光+暗角）、头像柔和暗影、前景虚焦大散景、左上呼吸漏光、外环慢速银白扫光弧
-  - SPIDERMAN WORKSPACE 字标改磨砂暗玻璃+细银边+红晕，t≈5.2s 起 1.15s SmoothStep 缓入（淡入+上浮+微缩放）
-  - 预热期用 WinEvent SHOW 钩子 + 40ms 轮询把 ChatGPT 大窗（主聊天窗 + 桌宠悬浮层）压到开屏窗后面，不隐藏页面（防止 WebView 节流导致皮肤注入失败）
-  - 流畅度优化：合成线程 HUD（预烘焙位图 + WPF 独立旋转/缩放/透明度动画）+ 画刷/钢笔/贴图刷/文本轮廓缓存冻结 + 揭晓后主线程零绘制（保持期 CPU≈0.44 核）
-  - 移除顶部中央 REEL 01 时间码（用户反馈顶中计时文字不搭），顶部只留品牌字标与 SPIDER-SENSE 微标
-  - 交接改 SW_SHOWNA 静默绘制 → 380ms 黑场遮罩 → 900ms 整窗渐隐 → 聚焦 GPT，消除跳窗闪烁
-  - config.json 支持 mode=auto|click、autoHoldMs、fadeMs、effects=false 应急、bootScript/bootLog/logFile/heroImage 路径覆盖
 files:
   - README.md
   - DISCLAIMER.md
-  - LICENSE
   - THIRD-PARTY-NOTICES.md
+  - LICENSE
   - PUBLIC-RELEASE-CHECKLIST.md
   - ASSET-MANIFEST.yaml
   - config.example.json
   - src/ShortcutLauncher.cs
   - src/build.ps1
-  - Spider-Codex.ico
-  - assets/splash-bg.jpg
-  - scarlet-transparent-frames/**
-notes: 与当前装机目录同源；上游第三方原件仍在公共库 repos/Iris-change/spider-codex（未改动）。本包已打包就绪但未上传发布。
-
-
-
-
-
-
-
-
-
-repo_scope_note: 本 GitHub 仓库只包含代码、构建脚本与文档；scarlet-transparent-frames/、Spider-Codex.ico、assets/splash-bg.jpg 不随仓库分发，请按 README 从上游自行获取或自备。
-
-
+  - assets/README.md
+  - .gitignore
+not_in_repo:
+  - scarlet-transparent-frames/** (get from upstream Iris-change/spider-codex)
+  - Spider-Codex.ico (upstream icon; optional for build)
+  - assets/splash-bg.jpg (optional user-supplied background)
+  - screenshots / GIFs / demo videos (not hosted; link to upstream demo)
