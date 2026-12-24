@@ -5,21 +5,22 @@
 二次创作自 Iris-change 的 [spider-codex](https://github.com/Iris-change/spider-codex)。原版是迈尔斯 + 红衣蜘蛛侠双角色，这里只留下红衣蜘蛛侠，并重新接上了我本地的皮肤与回复卡片注入链。
 
 > **开源范围先说清楚：这个仓库只开源代码。**
-> 仓库里只有启动器源码、构建脚本和文档；**动画帧、角色形象、图标、背景图、演示截图/GIF 一律没有放进仓库**，也不在 MIT 授权范围内。
+> 仓库里只有启动器源码、构建脚本和文档；**动画帧、角色形象、图标、背景图不随仓库分发**，也不在 MIT 授权范围内。`docs/` 里只保留了一段本仓库实际运行的预览 GIF / MP4，方便你看效果——它只是演示录像，不是可复用的素材包。
 > 红衣蜘蛛侠（Spider-Man）、彼得·帕克、战衣设计、名称及相关标志的版权与商标权，归 **迪士尼（Disney）、索尼（Sony）/ 漫威（Marvel）及其关联权利方** 所有。本项目是非官方、非商业的粉丝致敬作品，和迪士尼、索尼、漫威、OpenAI 都没有关系。
 
 > 如果它让你打开 ChatGPT 时多了半秒钟的好心情，顺手点一颗星吧，这对我真的很重要。
 
-## 动画演示
+## 动画演示（本仓库实录）
 
-原项目 [Iris-change/spider-codex](https://github.com/Iris-change/spider-codex) 把演示动图放在仓库 `docs/` 里，README 用「GIF 预览 + 点开看 MP4」的表格展示。本仓库只开源代码、不搬运角色素材，所以这里直接引用上游仓库托管的红衣蜘蛛侠演示动图与短片（未复制进本仓库）：
+下面这段是在我这台机器上跑出来的**本仓库版本**实录，不是上游原项目那版透明窗双角色演示：
 
-| 红衣蜘蛛侠开屏 | 手腕蛛丝开场 |
-| :---: | :---: |
-| [![红衣蜘蛛侠开屏演示（上游托管）](https://raw.githubusercontent.com/Iris-change/spider-codex/main/docs/scarlet-launch.gif)](https://github.com/Iris-change/spider-codex/blob/main/docs/scarlet-launch.mp4) | [![手腕蛛丝演示（上游托管）](https://raw.githubusercontent.com/Iris-change/spider-codex/main/docs/wrist-demo.gif)](https://github.com/Iris-change/spider-codex/blob/main/docs/wrist-demo.mp4) |
-| [观看红衣蜘蛛侠短片](https://github.com/Iris-change/spider-codex/blob/main/docs/scarlet-launch.mp4) | [观看腕部蛛丝短片](https://github.com/Iris-change/spider-codex/blob/main/docs/wrist-demo.mp4) |
+| 本仓库开屏实录 |
+| :---: |
+| [![本仓库开屏实录](docs/preview.gif)](docs/preview.mp4) |
+| [观看完整短片（MP4，1280×800 / 30fps）](docs/preview.mp4) |
 
-> 说明：动图展示的是上游原版（透明窗、迈尔斯 + 红衣蜘蛛侠双角色）里的红衣蜘蛛侠部分；本仓库的版本在它的 360 帧动画基础上，把窗口做成了全屏电影调色版，重做了 HUD、字标缓入、退场与防闪交接。本仓库本身不存放这些动图或任何角色截图。
+> GIF 为了加载速度压到 640 宽、12fps（约 8.2 MB），完整流畅版看 `docs/preview.mp4`（约 2.4 MB）。
+> 录像里包含的角色形象仅供演示本仓库效果，不随 MIT 授权，版权归迪士尼、索尼 / 漫威及其关联权利方所有；仓库里没有动画帧源图，想要自己运行请按下面教程从上游获取 `scarlet-transparent-frames/`。
 
 按时间顺序，打开本仓库版本后会依次看到：
 
@@ -59,6 +60,7 @@
 ├─ LICENSE                    上游 MIT 许可（仅代码/脚本/文档）+ 修改声明
 ├─ PUBLIC-RELEASE-CHECKLIST.md 公开发布前的自查清单
 ├─ ASSET-MANIFEST.yaml        资产范围与来源说明
+├─ docs/preview.gif|mp4       本仓库实录演示（非素材包，不在 MIT 范围）
 └─ assets/README.md           可选背景图放置说明
 ```
 
@@ -130,7 +132,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 
 ## 版权、致敬与素材边界（请认真看）
 
-- **开源范围**：本仓库只开源**代码、构建脚本与文档**。仓库内不包含，也不会以任何形式分发动画帧、角色形象、图标、背景图、演示截图或 GIF。
+- **开源范围**：本仓库只开源**代码、构建脚本与文档**；不包含可复用的动画帧、图标或背景图。`docs/` 里仅有一段本仓库实机运行的演示录像（GIF/MP4），含角色形象、仅供看效果，不在 MIT 范围。
 - **原作者**：Iris-change，项目 [Iris-change/spider-codex](https://github.com/Iris-change/spider-codex)（MIT，commit `6122f7b`）。本仓库是其 MIT 许可下的二次创作，保留原作者版权与许可声明；代码、构建脚本与文档同样按 MIT 提供。
 - **角色版权**：蜘蛛侠（Spider-Man）、彼得·帕克、猩红蜘蛛战衣、相关视觉元素、名称与标志的著作权和商标权，归 **迪士尼（Disney）、索尼（Sony）/ 漫威（Marvel）及其关联权利方** 所有。本仓库不主张对上述角色与形象的任何权利。
 - **角色范围**：本作**只有一位角色——红衣蜘蛛侠（Spider-Man / Scarlet Spider，彼得·帕克）**，**不包含迈尔斯·莫拉莱斯（Miles Morales）**。

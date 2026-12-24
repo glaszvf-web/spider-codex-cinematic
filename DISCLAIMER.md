@@ -32,3 +32,4 @@ This package (`spider-codex-cinematic`, “this package”) is a **fan-made, non
 
 Original upstream note (Iris-change README): *“Launcher source and build script are MIT licensed. Animation frames and icons are provided with the project solely for displaying and running the launcher. MIT covers the code only. Rights to Spider-Man, Miles, and related marks belong to their respective owners.”* This package retains that note and expands it defensively above.
 
+

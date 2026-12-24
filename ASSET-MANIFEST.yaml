@@ -47,8 +47,10 @@ files:
   - src/build.ps1
   - assets/README.md
   - .gitignore
+  - docs/preview.gif
+  - docs/preview.mp4
 not_in_repo:
   - scarlet-transparent-frames/** (get from upstream Iris-change/spider-codex)
   - Spider-Codex.ico (upstream icon; optional for build)
   - assets/splash-bg.jpg (optional user-supplied background)
-  - screenshots / GIFs / demo videos (not hosted; link to upstream demo)
+  - animation frames / icons / background source images (demo recording docs/preview.* IS hosted as preview only, not MIT)

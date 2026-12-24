@@ -29,7 +29,7 @@ The modified code, build script, and documentation are provided under the
 same MIT License above, with the original copyright notice preserved.
 
 SCOPE LIMITATION: The MIT License applies ONLY to the launcher code, build
-script, and documentation. It does NOT cover the animation frames
+script, and documentation. It does NOT cover the animation frames, the demo recording in docs/ (preview.gif / preview.mp4),
 (scarlet-transparent-frames/), the character likeness, Spider-Codex.ico, or
 any Spider-Man / Marvel elements. Those assets are included solely for
 non-commercial fan-tribute display and running the launcher, consistent with
@@ -38,3 +38,4 @@ and visual elements are the property of Disney / Marvel and their respective
 rights holders. This is an unofficial, non-commercial fan-made tribute with
 no affiliation with or endorsement by Disney, Marvel, Sony, or OpenAI.
 See DISCLAIMER.md and THIRD-PARTY-NOTICES.md for details.
+
