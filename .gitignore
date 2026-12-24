@@ -1,0 +1,13 @@
+# 本地构建产物与配置
+src/Spider-Shortcut.exe
+src/Spider-Codex.ico
+config.json
+logs/
+shortcut-check.txt
+
+# 不随仓库分发的角色素材
+scarlet-transparent-frames/
+detail-transparent-frames/
+assets/splash-bg.jpg
+assets/*.webp
+assets/*.png

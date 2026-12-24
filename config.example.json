@@ -1,0 +1,12 @@
+{
+  "_DOUBAO-ORIGIN": "Maintainer (DOUBAO-ORIGIN) 2026-12-22 · spider-codex-cinematic · derivative of Iris-change/spider-codex (MIT)",
+  "_comment": "复制为 Spider-Shortcut.exe 同目录的 config.json。路径可省略：缺省时相对 exe 目录查找 codex-boot.ps1 / logs / assets/splash-bg.jpg，没有宿主脚本会自动退化为只播动画。",
+  "mode": "auto",
+  "autoHoldMs": 1800,
+  "fadeMs": 900,
+  "effects": true,
+  "bootScript": "C:\\CodexBoot\\codex-boot.ps1",
+  "bootLog": "C:\\CodexBoot\\logs\\codex-boot.log",
+  "logFile": "C:\\CodexBoot\\logs\\boot.log",
+  "heroImage": "C:\\CodexBoot\\assets\\splash-bg.jpg"
+}
